@@ -1,1 +1,33 @@
-<div class="bg-aliceblue-500 h-full">Sidebar</div>
+<div class="bg-aliceblue-500 h-full">
+  <!-- Logo -->
+  <div class="flex items-center justify-start gap-2 px-10 py-5 select-none">
+    <span
+      class="bg-slateblue-500 rounded-full px-2 py-1 text-[11px] font-bold text-white"
+      >G</span
+    >
+    <p class="text-slateblue-500 text-[11px] font-bold uppercase">GOODFOOD</p>
+  </div>
+  <!-- Menu -->
+  <ul class="w-full px-2 py-10">
+    @for (title of items; track $index) {
+      <li class="menu-title">{{ title.name }}</li>
+      <ul class="p-2 space-y-1">
+        @for (subtitle of title.children; track $index) {
+          <li>
+            <a
+              class="menu-subtitle"
+              [routerLink]="subtitle.path"
+              routerLinkActive="*:text-slateblue-500 bg-slateblue-100"
+            >
+              <i
+                class="iconify text-darkgray-500 text-xl"
+                [attr.data-icon]="subtitle.icon"
+              ></i>
+              <p>{{ subtitle.name }}</p>
+            </a>
+          </li>
+        }
+      </ul>
+    }
+  </ul>
+</div>

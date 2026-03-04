@@ -10,12 +10,21 @@ export const routes: Routes = [
     children: [
       {
         path: '',
-        component: DashboardComponent,
+        redirectTo: 'dashboard',
+        pathMatch: 'full',
       },
       {
         path: 'dashboard',
         component: DashboardComponent,
       },
+      { path: 'dashboard', component: DashboardComponent },
+      { path: 'food-order', component: DashboardComponent },
+      { path: 'manage-menu', component: DashboardComponent },
+      { path: 'customer-review', component: DashboardComponent },
+      { path: 'settings', component: DashboardComponent },
+      { path: 'payment', component: DashboardComponent },
+      { path: 'accounts', component: DashboardComponent },
+      { path: 'help', component: DashboardComponent },
     ],
   },
 ];
