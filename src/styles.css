@@ -1,2 +1,42 @@
 /* You can add global styles to this file, and also import other style files */
 @import "tailwindcss";
+
+@theme {
+  --color-darkslateblue-50: oklch(0.95 0 255);
+  --color-darkslateblue-100: oklch(0.89 0 255);
+  --color-darkslateblue-200: oklch(0.76 0.01 255);
+  --color-darkslateblue-300: oklch(0.61 0.02 255);
+  --color-darkslateblue-400: oklch(0.46 0.02 255);
+  --color-darkslateblue-500: oklch(0.31 0.03 255);
+  --color-darkslateblue-600: oklch(0.27 0.03 255);
+  --color-darkslateblue-700: oklch(0.23 0.02 255);
+  --color-darkslateblue-800: oklch(0.2 0.02 255);
+  --color-darkslateblue-900: oklch(0.15 0.01 255);
+  --color-darkslateblue-950: oklch(0.11 0.01 255);
+}
+@theme {
+  --color-aliceblue-50: oklch(1 0 277);
+  --color-aliceblue-100: oklch(0.99 0 277);
+  --color-aliceblue-200: oklch(0.99 0 277);
+  --color-aliceblue-300: oklch(0.98 0.01 277);
+  --color-aliceblue-400: oklch(0.97 0.01 277);
+  --color-aliceblue-500: oklch(0.96 0.01 277);
+  --color-aliceblue-600: oklch(0.84 0.01 277);
+  --color-aliceblue-700: oklch(0.72 0.01 277);
+  --color-aliceblue-800: oklch(0.63 0.01 277);
+  --color-aliceblue-900: oklch(0.47 0 277);
+  --color-aliceblue-950: oklch(0.34 0 277);
+}
+@theme {
+  --color-slateblue-50: oklch(0.97 0.01 275);
+  --color-slateblue-100: oklch(0.92 0.02 275);
+  --color-slateblue-200: oklch(0.84 0.05 275);
+  --color-slateblue-300: oklch(0.74 0.07 275);
+  --color-slateblue-400: oklch(0.64 0.1 275);
+  --color-slateblue-500: oklch(0.54 0.13 275);
+  --color-slateblue-600: oklch(0.47 0.11 275);
+  --color-slateblue-700: oklch(0.4 0.1 275);
+  --color-slateblue-800: oklch(0.35 0.09 275);
+  --color-slateblue-900: oklch(0.26 0.06 275);
+  --color-slateblue-950: oklch(0.19 0.05 275);
+}
