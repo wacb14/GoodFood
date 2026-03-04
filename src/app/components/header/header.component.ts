@@ -8,7 +8,7 @@ import { Component } from '@angular/core';
 })
 export class HeaderComponent {
   user = {
-    avatar:'burguer.png',
+    avatar:'burger.png',
     nickname: 'Delicious Burger',
   };
 }

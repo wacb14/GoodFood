@@ -1,1 +1,86 @@
-<div class="h-full max-h-full w-full max-w-full">Dashboard</div>
+<div class="h-full max-h-full w-full max-w-full px-10 py-4">
+  <h2 class="py-4 text-[18px] font-medium">Dashboard</h2>
+  <div class="grid grid-cols-12">
+    <div
+      class="border-aliceblue-600 col-span-8 flex flex-col gap-2 border-r border-b pe-10 pb-10"
+    >
+      <div class="flex justify-between">
+        <div class="flex flex-col gap-2 pe-10">
+          <h3 class="subtitle-1">Revenue</h3>
+          <h1 class="text-[20px] font-medium">IDR 7.852.000</h1>
+          <span class="flex gap-2">
+            <span class="flex items-center *:text-[12px] *:text-green-600">
+              <i class="iconify" data-icon="fluent:arrow-up-12-filled"></i>
+              <p>2.1%</p>
+            </span>
+            <p class="subtitle-2">vs last week</p>
+          </span>
+          <p class="subtitle-2">Sales from 1-12 Dec, 2020</p>
+        </div>
+        <div>
+          <button class="btn-secondary">View Report</button>
+        </div>
+      </div>
+    </div>
+    <div class="border-aliceblue-600 col-span-4 border-b ps-10 pb-10">
+      <div class="flex justify-between">
+        <div>
+          <p class="subtitle-1">Order Time</p>
+          <p class="subtitle-2">From 1-6 Dec, 2020</p>
+        </div>
+        <div>
+          <button class="btn-secondary">View Report</button>
+        </div>
+      </div>
+    </div>
+    <div class="border-aliceblue-600 col-span-4 border-r pe-10 py-10">
+      <div>
+        <p class="subtitle-1">Your Rating</p>
+        <p class="subtitle-2">Lorem ipsum dolor sit amet consectetur</p>
+      </div>
+    </div>
+    <div class="border-aliceblue-600 col-span-4 border-r px-10 py-10">
+      <div>
+        <p class="subtitle-1">Most Ordered Food</p>
+        <p class="subtitle-2">Adipisicing elit. Facilis vero quisquam</p>
+      </div>
+      <div>
+        <ul class="flex flex-col gap-2 pt-6">
+          @for (food of foods; track $index) {
+            <li class="border-aliceblue-600 m-0 flex justify-between gap-2 p-1 hover:bg-slateblue-100 hover:text-slateblue-500">
+              <span class="flex justify-between gap-10">
+                <img
+                  [src]="food.image"
+                  alt="food img"
+                  class="h-7 w-7 rounded-full bg-black p-0.5"
+                />
+                <p>{{ food.name }}</p>
+              </span>
+              <p>IDR {{ food.price }}</p>
+            </li>
+            <hr class="text-aliceblue-600 w-full last:hidden" />
+          }
+        </ul>
+      </div>
+    </div>
+    <div class="bor col-span-4 ps-10 py-10">
+      <div class="flex justify-between">
+        <div class="flex flex-col gap-2 pe-10">
+          <h3 class="subtitle-1">Order</h3>
+          <h1 class="text-[20px] font-medium">2568</h1>
+          <span class="flex gap-2">
+            <span class="flex items-center *:text-[12px] *:text-red-600">
+              <i class="iconify" data-icon="fluent:arrow-down-12-filled"></i>
+              <p>2.1%</p>
+            </span>
+            <p class="subtitle-2">vs last week</p>
+          </span>
+          <p class="subtitle-2">Sales from 1-6 Dec, 2020</p>
+        </div>
+        <div>
+          <button class="btn-secondary">View Report</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
