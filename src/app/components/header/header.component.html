@@ -1,1 +1,42 @@
-<div class="h-16 w-full max-w-full">Header</div>
+<div class="flex h-16 w-full max-w-full justify-around px-15">
+  <div class="flex w-200 flex-1 items-center justify-start">
+    <div class="relative">
+      <input
+        type="text"
+        class="bg-aliceblue-400 focus:outline-slateblue-500 placeholder:text-aliceblue-800 peer font-poppins w-150 rounded-md px-3 py-2 text-[12px] focus:outline-2"
+        placeholder="Search"
+      />
+      <i
+        class="iconify text-aliceblue-800 peer-focus:text-slateblue-500 absolute top-2 right-3 text-lg"
+        data-icon="stash:search-solid"
+      ></i>
+    </div>
+  </div>
+  <div class="flex w-100 flex-initial items-center justify-end gap-4">
+    <span
+      class="flex h-8 w-8 cursor-pointer items-center justify-center rounded-full bg-orange-500/30"
+    >
+      <img [src]="user.avatar" alt="avatar" />
+    </span>
+    <span class="flex cursor-pointer items-center gap-2 hover:*:text-slateblue-500 hover:bg-slateblue-100 p-1 rounded-md">
+      <p class="text-[12px]">{{ user.nickname }}</p>
+      <i
+        class="iconify text-darkgray-600 self-end text-xl"
+        data-icon="lsicon:down-filled"
+      ></i>
+    </span>
+    <div
+      class="hover:**:text-slateblue-500 hover:bg-slateblue-100 cursor-pointer rounded-full p-2"
+    >
+      <div class="relative">
+        <div
+          class="absolute top-0 right-0 h-2 w-2 rounded-full border border-white bg-red-500"
+        ></div>
+        <i
+          class="iconify text-darkgray-500 text-xl"
+          data-icon="mdi:bell"
+        ></i>
+      </div>
+    </div>
+  </div>
+</div>
