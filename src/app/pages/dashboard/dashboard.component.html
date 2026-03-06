@@ -3,7 +3,7 @@
   <div class="grid w-full grid-cols-12 gap-4 lg:gap-0">
     <div
       class="border-aliceblue-600 col-span-12 flex flex-col gap-2 lg:border-r border-b lg:pe-10 lg:pb-10 lg:col-span-8"
-    >lg:
+    >
       <div class="flex justify-between">
         <div class="flex flex-col gap-2 pe-10">
           <h3 class="subtitle-1">Revenue</h3>
@@ -18,7 +18,7 @@
           <p class="subtitle-2">Sales from 1-12 Dec, 2020</p>
         </div>
         <div>
-          <button class="btn-secondary">View Report</button>
+          <button class="btn-secondary" (click)="openRevenueModal()">View Report</button>
         </div>
       </div>
       <app-column-chart />
@@ -32,7 +32,7 @@
           <p class="subtitle-2">From 1-6 Dec, 2020</p>
         </div>
         <div>
-          <button class="btn-secondary">View Report</button>
+          <button class="btn-secondary" (click)="openOrderTimeModal()">View Report</button>
         </div>
       </div>
       <app-pie-chart />
@@ -89,10 +89,19 @@
           <p class="subtitle-2">Sales from 1-6 Dec, 2020</p>
         </div>
         <div>
-          <button class="btn-secondary">View Report</button>
+          <button class="btn-secondary" (click)="openOrderModal()">View Report</button>
         </div>
       </div>
       <app-line-chart />
     </div>
   </div>
 </div>
+
+<!-- Modal -->
+@if (isModalOpen$ | async) {
+  <app-modal
+    [chartOptions]="chartOptions$ | async"
+    [modalTitle]="(modalTitle$ | async) || ''"
+    (close)="closeModal()"
+  ></app-modal>
+}
