@@ -5,6 +5,9 @@
 @theme {
   --font-poppins: "Poppins", sans-serif;
 }
+@layer base {
+  html { font-family: var(--font-poppins); }
+}
 
 @theme {
   --color-darkslateblue-50: oklch(0.95 0 255);
