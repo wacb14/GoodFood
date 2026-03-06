@@ -1,14 +1,22 @@
-<div class="flex w-full max-w-full h-dvh overflow-x-hidden">
-  <nav class="h-dvh max-h-dvh w-60 flex-none">
+<div class="relative flex h-dvh max-h-dvh w-full max-w-full overflow-x-hidden">
+  <nav
+    class="absolute top-0 left-0 z-50 h-dvh w-60 flex-none -translate-x-100 transition-all duration-300 lg:static lg:translate-x-0"
+    [ngClass]="{ 'translate-x-0': !hiddenMenu }"
+  >
     <app-sidebar />
   </nav>
+  <div
+    class="absolute top-0 left-0 z-40 h-full w-full bg-[#000000a1]"
+    [ngClass]="{ hidden: hiddenMenu }"
+    (click)="toggleMenu()"
+  ></div>
   <div class="flex flex-1 flex-col">
     <header class="h-16 max-h-16 w-full max-w-full">
       <app-header />
     </header>
     <hr class="text-aliceblue-600 w-full" />
-    <body class="h-fit w-full max-w-full overflow-y-auto">
+    <main class="h-100 w-full max-w-full flex-1 overflow-auto">
       <router-outlet />
-    </body>
+    </main>
   </div>
 </div>

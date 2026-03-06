@@ -1,5 +1,6 @@
-import { Component } from '@angular/core';
+import { Component, inject } from '@angular/core';
 import { RouterLink, RouterLinkActive } from '@angular/router';
+import { MenuService } from '../../services/menu.service';
 interface Title {
   name: string;
   icon?: string;
@@ -13,6 +14,7 @@ interface Title {
   styleUrl: './sidebar.component.css',
 })
 export class SidebarComponent {
+  menuService = inject(MenuService);
   items: Title[] = [
     {
       name: 'Menu',
@@ -45,4 +47,7 @@ export class SidebarComponent {
       ],
     },
   ];
+  toggleMenu() {
+    this.menuService.toggleMenu();
+  }
 }
